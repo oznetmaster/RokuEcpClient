@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;net472</TargetFrameworks>
+    <RootNamespace>Roku.Ecp</RootNamespace>
+    <PackageId>RokuEcpClient</PackageId>
+    <Description>Independent asynchronous local network Roku External Control Protocol client for .NET Framework 4.7.2 and .NET 10.</Description>
+    <PackageProjectUrl>https://github.com/oznetmaster/RokuEcpClient</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/oznetmaster/RokuEcpClient</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <PackageReleaseNotes>https://github.com/oznetmaster/RokuEcpClient/releases/tag/v$(Version)</PackageReleaseNotes>
+    <PackageTags>roku;ecp;remote;media-player</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <WarningsAsErrors>$(WarningsAsErrors);CS1570;CS1572;CS1573;CS1574;CS1584;CS1591;CS1658;CS1734;CS1710;CS1711;CS1712</WarningsAsErrors>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Net.Http" Condition="'$(TargetFramework)' == 'net472'" />
+    <None Include="../../README.md;../../LICENSE;../../ATTRIBUTIONS.md;../../THIRD-PARTY-NOTICES.txt" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

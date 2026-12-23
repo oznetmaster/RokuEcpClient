@@ -1,0 +1,1 @@
+RokuEcpClient uses .NET framework libraries only. No third-party binaries are bundled. See ATTRIBUTIONS.md for protocol references.

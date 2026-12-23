@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/RokuEcpClient/RokuEcpClient.csproj" />
+  <Project Path="tests/RokuEcpClient.Tests/RokuEcpClient.Tests.csproj" />
+</Solution>

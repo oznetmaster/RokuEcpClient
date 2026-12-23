@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "name": "RokuEcpClient",
+  "versionFile": "Directory.Build.props",
+  "versionXPath": "/Project/PropertyGroup/Version",
+  "notesFile": "release-notes/v{version}.md",
+  "packages": [
+    {
+      "id": "RokuEcpClient",
+      "frameworks": [
+        "net472",
+        "net10.0"
+      ],
+      "project": "src/RokuEcpClient/RokuEcpClient.csproj",
+      "symbols": true,
+      "assembly": "RokuEcpClient"
+    }
+  ],
+  "applications": [],
+  "documents": [
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "ATTRIBUTIONS.md",
+    "THIRD-PARTY-NOTICES.txt"
+  ],
+  "rawLibraries": false,
+  "libraryArchive": false
+}
